@@ -13,3 +13,8 @@ nav a {
   color: #333; /* link color */
   font-weight: bold;
 }
+table{
+  width: 500px;
+  margin: 0;
+  background-color: #e0e0e0;
+}
